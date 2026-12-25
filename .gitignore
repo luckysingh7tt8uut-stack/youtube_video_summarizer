@@ -1,0 +1,6 @@
+.env
+myenv
+venv/
+__pycache__/
+*.pyc
+study_notes.pdf
